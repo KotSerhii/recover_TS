@@ -1,2 +1,6 @@
 # Project exclude paths
 /Topics/Topic1/main.js
+/.idea/misc.xml
+/.idea/modules.xml
+/.idea/vcs.xml
+/.idea/workspace.xml

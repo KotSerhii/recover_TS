@@ -63,7 +63,7 @@
 
     let str = 'Ревуть воли як ясла повні';
 
-    function stringToArray(str:string) {
+    function stringToArray(str:string):string[]|string {
         if (typeof str === 'string') {
             return str.split(' ')
         }
@@ -81,7 +81,7 @@
 //
     let numArr:number[] = [10, 8, -7, 55, 987, -1011, 0, 1050, 0];
 
-    let mapedNumArr:string[] = numArr.map((value:number) => {
+    let mapedNumArr:string[] = numArr.map((value:number):string => {
         // return `${value}`;
         // return value.toString();
         // return value + '';

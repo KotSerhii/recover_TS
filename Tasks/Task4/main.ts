@@ -595,7 +595,7 @@ console.log(wordFromArray);
 //
 // – створити функцію, яка обчислює та повертає площу прямокутника зі сторонами  а і б
 
-function square(a:number, b:number) {
+function square(a:number, b:number):number {
     return a * b;
 }
 
@@ -607,7 +607,7 @@ console.log(a);
 //
 // – створити функцію, яка обчислює та повертає площу кола з радіусом r
 
-function circleSquare(radius:number) {
+function circleSquare(radius:number):number {
     return Math.PI * radius * radius;
 }
 
@@ -617,7 +617,7 @@ console.log(circleSquare(5));
 //
 // – створити функцію, яка обчислює та повертає площу циліндру висотою h, та радіусом r
 
-function cylinderSquare(radius:number, height:number) {
+function cylinderSquare(radius:number, height:number):number {
     return 2 * Math.PI * radius * height;
 }
 
@@ -629,7 +629,7 @@ console.log(cylinderSquare(4, 10));
 
 let arrH:(string|boolean|number)[] = [123, 'klkjl', true, false, 'Ok'];
 
-function iteratorH(array:(string|boolean|number)[]) {
+function iteratorH(array:(string|boolean|number)[]):void {
     for (let i = 0; i < array.length; i++) {
         console.log(array[i]);
     }
@@ -641,7 +641,7 @@ iteratorH(arrH);
 //
 // – створити функцію, яка створює параграф з текстом та виводить його через document.write. Текст задати через аргумент
 
-function createParagraph(text:string) {
+function createParagraph(text:string):void {
     document.write(`<p>${text}</p>`);
 }
 
@@ -649,7 +649,7 @@ createParagraph('Hello Padavan');
 
 // – створити функцію, яка створює ul з трьома елементами li та виводить його через document.write. Текст li задати через аргумент всім однаковий
 
-    function addList(text:string) {
+    function addList(text:string):void {
         document.write(`<ul>
 <li>${text}</li>
 <li>${text}</li>
@@ -665,7 +665,7 @@ createParagraph('Hello Padavan');
 //
 // – створити функцію, яка створює ul з  елементами li. Текст li задати через аргумент всім однаковий. Кількість li визначається другим аргументом, який є числовим (тут використовувати цикл) та виводить його через document.write
 
-function addListNum(text:string, number:number) {
+function addListNum(text:string, number:number):void {
     document.write(`<ul>`)
 
     for (let i = 0; i < number; i++) {
@@ -683,7 +683,7 @@ addListNum("I can't believe!", 5);
 
 let arrPrimitive:(string|number|boolean)[] = [23, 9595, 'tyu', 'eieie', false, true, 'game'];
 
-function iterPrimitive(arr:(string|number|boolean)[]) {
+function iterPrimitive(arr:(string|number|boolean)[]):void {
     document.write(`<ul>`)
     for (const item of arr) {
         document.write(`<li>${item}</li>`)
@@ -715,7 +715,7 @@ interface IUser {
         {id: 10, name: "Jane", age: 29},
     ];
 
-function addUser(users:IUser[]) {
+function addUser(users:IUser[]):void {
     for (const user of users) {
     document.write(`<div>${user.id} - name:${user.name} - age${user.age}</div>`)
             }
@@ -727,7 +727,7 @@ function addUser(users:IUser[]) {
 // – створити функцію яка повертає найменьше число з масиву
 let arrN:number[] = [4, 56, 8, 23, 34, 76, 5, 3, 45, 76, 78, 99];
 
-function minNumber(arr:number[]) {
+function minNumber(arr:number[]):number {
     let min = arr[0];
     for (let i = 1; i < arr.length; i++) {
         if (arr[i] < min) {
@@ -743,7 +743,7 @@ console.log(minNumber(arrN));
 //
 // – створити функцію sum(arr), яка приймає масив чисел, сумує значення елементів масиву та повертає його. Приклад sum([1,2,10]) //->13
 
-function sumArrayNumbers(arr:number[]) {
+function sumArrayNumbers(arr:number[]):number {
     let sum = 0;
     for (const number of arr) {
         sum += number;
@@ -760,7 +760,7 @@ console.log(sumArrayNumbers([1, 2, 10]));
 //
 //     Приклад  swap([11,22,33,44],0,1) //=> [22,11,33,44]
 
-function swap(arr:number[], index1:number, index2:number) {
+function swap(arr:number[], index1:number, index2:number):number[]|string {
     if(index1<arr.length && index2<arr.length){
         let first = arr[index1];
         arr[index1] = arr[index2];
@@ -782,7 +782,7 @@ let currencyValues:{currency:string,value:number}[]=[
     {currency:'USD', value:45},
     {currency: 'EUR', value:50}
 ]
-function exchange(sumUAH:number,currencyValues:{currency:string,value:number}[],exchangeCurrency:string){
+function exchange(sumUAH:number,currencyValues:{currency:string,value:number}[],exchangeCurrency:string):number|void{
     for (const currency of currencyValues){
         if(currency.currency===exchangeCurrency){
             return sumUAH/currency.value;

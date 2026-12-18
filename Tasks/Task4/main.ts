@@ -697,30 +697,30 @@ iterPrimitive(arrPrimitive);
 //
 // – створити функцію, яка приймає масив об’єктів з наступними полями id,name,age , та виводить їх в документ. Для кожного об’єкту окремий блок.
 
-interface IUser {
-    id: number;
-    name: string;
-    age: number;
-}
-    let usersJ:IUser[] = [
-        {id: 1, name: "John", age: 25},
-        {id: 2, name: "Jane", age: 29},
-        {id: 3, name: "John", age: 21},
-        {id: 4, name: "Jane", age: 15},
-        {id: 5, name: "John", age: 45},
-        {id: 6, name: "Jane", age: 35},
-        {id: 7, name: "John", age: 26},
-        {id: 8, name: "Jane", age: 27},
-        {id: 9, name: "John", age: 28},
-        {id: 10, name: "Jane", age: 29},
-    ];
-
-function addUser(users:IUser[]):void {
-    for (const user of users) {
-    document.write(`<div>${user.id} - name:${user.name} - age${user.age}</div>`)
-            }
-}
-    addUser(usersJ);
+// interface IUser {
+//     id: number;
+//     name: string;
+//     age: number;
+// }
+//     let usersJ:IUser[] = [
+//         {id: 1, name: "John", age: 25},
+//         {id: 2, name: "Jane", age: 29},
+//         {id: 3, name: "John", age: 21},
+//         {id: 4, name: "Jane", age: 15},
+//         {id: 5, name: "John", age: 45},
+//         {id: 6, name: "Jane", age: 35},
+//         {id: 7, name: "John", age: 26},
+//         {id: 8, name: "Jane", age: 27},
+//         {id: 9, name: "John", age: 28},
+//         {id: 10, name: "Jane", age: 29},
+//     ];
+//
+// function addUser(users:IUser[]):void {
+//     for (const user of users) {
+//     document.write(`<div>${user.id} - name:${user.name} - age${user.age}</div>`)
+//             }
+// }
+//     addUser(usersJ);
 
 //     #pghbnSB
 //
